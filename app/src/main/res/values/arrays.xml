@@ -1,0 +1,14 @@
+<resources>
+    <string-array name="roles">
+        <item>Student</item>
+        <item>Teacher</item>
+    </string-array>
+
+    <string-array name="sections">
+        <item>BSN-3A</item>
+        <item>BSN-3B</item>
+        <item>BSN-3C</item>
+        <item>BSN-3D</item>
+        <item>BSN-3E</item>
+    </string-array>
+</resources>

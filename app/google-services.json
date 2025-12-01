@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "291701324257",
+    "project_id": "qrattendanceapp-8b912",
+    "storage_bucket": "qrattendanceapp-8b912.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:291701324257:android:dfe20545697412bc5b7aa0",
+        "android_client_info": {
+          "package_name": "com.example.qrattendanceapp"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDz65oXG8aMToB5rN2Q1lw58cT-wYV6krk"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
